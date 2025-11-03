@@ -1,0 +1,11 @@
+{
+  "name": "vaibhav-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Vaibhav - Resume & Bio-data",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "Vaibhav",
+  "license": "ISC"
+}
